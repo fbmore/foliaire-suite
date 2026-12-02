@@ -4,7 +4,7 @@ Screen recording, screenshots, audio and portfolio publishing for [Foliàire](ht
 
 ## Download
 
-Get the newest DMG from **[Releases](https://github.com/fbmore/foliaire-suite/releases/latest)** (or [foliairestudio.com/mac](https://www.foliairestudio.com/mac)), open it and drag Foliàire Suite to Applications.
+**[Download Foliàire Suite](https://github.com/fbmore/foliaire-suite/releases/latest/download/Foliaire-Suite.dmg)** (the newest DMG), open it and drag Foliàire Suite to Applications. Notes for each version are on [Releases](https://github.com/fbmore/foliaire-suite/releases).
 
 Requires macOS 26 or later on Apple silicon. Every build is signed with a Developer ID and notarized by Apple.
 
