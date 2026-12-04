@@ -6,6 +6,17 @@
     <description>Updates for Foliàire Suite for Mac.</description>
     <language>en</language>
     <item>
+      <title>Foliàire Suite 1.0 (3.22)</title>
+      <pubDate>Fri, 04 Dec 2026 17:11:16 GMT</pubDate>
+      <sparkle:version>3.22</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/foliaire-suite/releases/tag/v1.0-3.22</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 1.0 (3.22)</h3><ul><li>3.22: RAW re-develop keeps Rotate 90°, match_colors regions, set_raw_rotation</li><li>match_colors: optional region / reference_region to measure part of the frame</li><li>RAW re-develop keeps Rotate 90° (no more sideways/miscropped images)</li><li>Color fit measures RAW images through their RAW develop</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/foliaire-suite/releases/download/v1.0-3.22/Foliaire-Suite-1.0-3.22.zip" type="application/octet-stream"
+        sparkle:edSignature="Y3ktaBbK8xJJ41ezOgiQW8rQl5q8eN5ruRSFUPH0FsGYpVm+nLMgzMMfWB9X0zBQmsSvpHhIhux2nxEEpFVvAw==" length="23262932"/>
+    </item>
+    <item>
       <title>Foliàire Suite 1.0 (3.21)</title>
       <pubDate>Fri, 04 Dec 2026 15:52:49 GMT</pubDate>
       <sparkle:version>3.21</sparkle:version>
