@@ -6,6 +6,17 @@
     <description>Updates for Foliàire Suite for Mac.</description>
     <language>en</language>
     <item>
+      <title>Foliàire Suite 1.0 (3.21)</title>
+      <pubDate>Fri, 04 Dec 2026 15:52:49 GMT</pubDate>
+      <sparkle:version>3.21</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/foliaire-suite/releases/tag/v1.0-3.21</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 1.0 (3.21)</h3><ul><li>3.21: Compare culling, crop nudge, color balance + match, MCP tools</li><li>QA pass: crash, data-loss and CPU/memory fixes</li><li>Tests: tab order and dictation digit include the Design tab (shipped in 3.19)</li><li>Data-safety audit: no silent data loss in replace, delete, load, save or capture</li><li>Release tracking: Foliaire-Suite.dmg for people, versioned zip for Sparkle</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/foliaire-suite/releases/download/v1.0-3.21/Foliaire-Suite-1.0-3.21.zip" type="application/octet-stream"
+        sparkle:edSignature="lALGf31vtukkAoBsuh/ArWguGpA2Fuz6LdGhexrHnnMLbfnTMjVcZvTnzzA2CKQaZlPi1CL1z+TPD2JayLfTCQ==" length="23237267"/>
+    </item>
+    <item>
       <title>Foliàire Suite 1.0 (3.20)</title>
       <pubDate>Tue, 01 Dec 2026 10:50:33 GMT</pubDate>
       <sparkle:version>3.20</sparkle:version>
