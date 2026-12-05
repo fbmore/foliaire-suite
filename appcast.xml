@@ -6,6 +6,17 @@
     <description>Updates for Foliàire Suite for Mac.</description>
     <language>en</language>
     <item>
+      <title>Foliàire Suite 1.0 (3.23)</title>
+      <pubDate>Sat, 05 Dec 2026 05:19:19 GMT</pubDate>
+      <sparkle:version>3.23</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/foliaire-suite/releases/tag/v1.0-3.23</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 1.0 (3.23)</h3><ul><li>3.23</li><li>Reject in the AI image editor no longer crashes (exclusivity violation); Capture thumbnails go up to 3x larger, capped to the panel width</li><li>AI image editor: shrink photo and reference images before upload</li><li>Open sessions pick up MCP edits; sessions remember their cull filter</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/foliaire-suite/releases/download/v1.0-3.23/Foliaire-Suite-1.0-3.23.zip" type="application/octet-stream"
+        sparkle:edSignature="opRkJCTntSscoZSE12cXqQYsCdlT+KzW1PnhFC3sV5+jsvaptWKbDAa1eXx4ZbanMKuhHmO2wqYEa9SNOOxbBw==" length="23287271"/>
+    </item>
+    <item>
       <title>Foliàire Suite 1.0 (3.22)</title>
       <pubDate>Fri, 04 Dec 2026 17:11:16 GMT</pubDate>
       <sparkle:version>3.22</sparkle:version>
