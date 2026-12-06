@@ -6,6 +6,17 @@
     <description>Updates for Foliàire Suite for Mac.</description>
     <language>en</language>
     <item>
+      <title>Foliàire Suite 1.0 (3.24)</title>
+      <pubDate>Sun, 06 Dec 2026 02:49:17 GMT</pubDate>
+      <sparkle:version>3.24</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/fbmore/foliaire-suite/releases/tag/v1.0-3.24</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>What's new in 1.0 (3.24)</h3><ul><li>3.24</li><li>Capture gallery: pin cull badges to the photo&#x27;s corners</li></ul>]]></description>
+      <enclosure url="https://github.com/fbmore/foliaire-suite/releases/download/v1.0-3.24/Foliaire-Suite-1.0-3.24.zip" type="application/octet-stream"
+        sparkle:edSignature="i7vTNcYZgqRGfFhvdrPIScLBYkDcObM96JSbdP+kdQsbj+ToHwXl8NPgFx+2NfXzTpfwvawChbMh+Mt+fMiwCw==" length="23287017"/>
+    </item>
+    <item>
       <title>Foliàire Suite 1.0 (3.23)</title>
       <pubDate>Sat, 05 Dec 2026 05:19:19 GMT</pubDate>
       <sparkle:version>3.23</sparkle:version>
