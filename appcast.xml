@@ -12,7 +12,7 @@
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:fullReleaseNotesLink>https://github.com/fbmore/foliaire-suite/releases/tag/v1.0-3.27</sparkle:fullReleaseNotesLink>
-      <description><![CDATA[<h3>What's new in 1.0 (3.27)</h3><ul><li>build-dmg: notarize with an App Store Connect API key (NOTARY_KEY_PATH/ID/ISSUER_ID)</li><li>3.27</li><li>Fix crashes and lost work in Animate, sign-in, Site Designer, review notes and the MCP helper</li></ul>]]></description>
+      <description><![CDATA[<h3>What's new in 1.0 (3.27)</h3><ul><li>Sign-in: a locked Keychain at launch or a refresh without network no longer signs you out or drops profiles</li><li>Animate: unsaved Edit Style changes survive opening another animation or quitting; renders with odd durations, frame rates or sizes no longer crash</li><li>AI image editor: a damaged session file is set aside, not replaced; the prompt and attachments survive quitting</li><li>Review notes, Site Designer and the MCP helper: fixes for lost comments, lost design edits and unsent messages, and for crashes on bad values</li></ul>]]></description>
       <enclosure url="https://github.com/fbmore/foliaire-suite/releases/download/v1.0-3.27/Foliaire-Suite-1.0-3.27.zip" type="application/octet-stream"
         sparkle:edSignature="4XGY/WjeiapInvzypdfCDAHbgfKdfzOipdin3Y6QIeHkuIxOsrowv8MkQVewmX0pb/XhRDavKwfYaMiBPz/dBQ==" length="23398917"/>
     </item>
